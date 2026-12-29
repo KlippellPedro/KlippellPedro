@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Pedro Nadalon Klippel — Desenvolvedor Full Stack Júnior">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120820"/>
+      <stop offset="0.55" stop-color="#1e0f3d"/>
+      <stop offset="1" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+  <g fill="none" stroke="#a78bfa" stroke-opacity="0.18">
+    <circle cx="1060" cy="40" r="150"/>
+    <circle cx="1060" cy="40" r="105"/>
+    <circle cx="1060" cy="40" r="62"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <circle cx="150" cy="160" r="86" fill="#120820" stroke="#a78bfa" stroke-width="5"/>
+    <text x="150" y="186" text-anchor="middle" font-size="72" font-weight="700" fill="#c4b5fd">PK</text>
+    <text x="285" y="128" font-size="54" font-weight="700" fill="#ffffff">Pedro Nadalon Klippel</text>
+    <text x="288" y="178" font-size="30" font-weight="600" fill="url(#neon)">Desenvolvedor Full Stack Júnior</text>
+    <text x="288" y="222" font-size="21" fill="#d6bcfa">Python · Flask · React · TypeScript · SQL — do banco de dados à interface</text>
+    <rect x="288" y="246" width="150" height="5" rx="2.5" fill="url(#neon)"/>
+    <text x="288" y="286" font-size="18" fill="#b79ced">Porto Alegre/RS · Brasil</text>
+  </g>
+</svg>
